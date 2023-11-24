@@ -1,3 +1,3 @@
-- [Prozesse 1](/Prozessübersicht)
+- [Prozesse 1](https://github.com/MarLau85/Portfolio1/wiki/Prozessübersicht)
 - Thema 2
 - Thema 3
