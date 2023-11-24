@@ -1,3 +1,3 @@
-- [Prozesse 1](Prozessübersicht)
+- [Prozesse 1](/Prozessübersicht)
 - Thema 2
 - Thema 3
